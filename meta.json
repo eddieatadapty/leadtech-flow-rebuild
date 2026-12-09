@@ -1,0 +1,87 @@
+{
+ "scope": "flows",
+ "app": "Video Up! Video Editor & Maker",
+ "app_store_id": "1585824635",
+ "publisher": "Leadtech (MAETCH EXPANSION, S.L.)",
+ "flows": [
+  {
+   "channel": "Meta",
+   "ad": "You’ve been editing reels wrong!",
+   "headline": "Edit your Reels the right way",
+   "paywall_opens_on": "Weekly, 3 days free then $10.99 a week, with Today, Day 2 and Day 3 on a timeline",
+   "note": "asks where they post and cuts their three clips to the beat in 9:16 before any price"
+  },
+  {
+   "channel": "Meta",
+   "ad": "CupCut is DEAD … just upload your clips to the template",
+   "headline": "Just upload your clips. The template does the rest.",
+   "paywall_opens_on": "1 year, $35.99 a year · $0.69 a week · 94% less than weekly",
+   "note": "asks what the video is for and fills that template with their clips before any price"
+  },
+  {
+   "channel": "Meta",
+   "ad": "If you want to start this … (followers, TikTok views)",
+   "headline": "Turn your clips into posts people finish",
+   "paywall_opens_on": "1 year, $35.99 a year, under ★ 4.6 from 98K ratings and a creator’s review",
+   "note": "asks what they post most and shows a trending template with captions on before any price"
+  }
+ ],
+ "ads_status": "none of the page’s ~930 Meta ads was active on 9 December 2026; these three ran between 30 December 2025 and 8 October 2026",
+ "prices": {
+  "weekly": "$10.99 (1 Week Plan)",
+  "yearly": "$35.99 (1 Year Basic), $0.69 a week, 94% less than 52 weeks at $10.99",
+  "trial": "3 days",
+  "source": "US App Store in-app purchases, 9 December 2026; the 3-day trial from Apple’s purchase sheet for 1 Week Plan in a recording of their onboarding, August 2026"
+ },
+ "today": {
+  "text": "every install sees the same four slides, “Stunning video projects” to “Top-class Video Editor”, then a paywall with Weekly Access FREE, Monthly Access $2.99 and Try for Free",
+  "source": "audit_frames"
+ },
+ "asks": [
+  "Where will you post it?",
+  "What’s the video for?",
+  "What do you post most?"
+ ],
+ "paywall": {
+  "headline": "Three days free. Here is every one of them.",
+  "uses_answers": true
+ },
+ "rebuild": "each Meta ad’s promise opens its own first launch: one question, three clips, their first video before the paywall, the free days shown and the year called a year",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Open on the ad’s promise and ask one question",
+   "screen": "One question",
+   "outcome": "CR +10–15%"
+  },
+  {
+   "n": 2,
+   "title": "Let them make a video before any price",
+   "screen": "First video",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 3,
+   "title": "Show the three free days, and the day it charges",
+   "screen": "Paywall",
+   "outcome": "CR +5–10%"
+  },
+  {
+   "n": 4,
+   "title": "Call the year a year",
+   "screen": "Paywall",
+   "outcome": "ARPU +5–10%"
+  },
+  {
+   "n": 5,
+   "title": "If they close, keep the draft and offer the year once",
+   "screen": "If they close",
+   "outcome": "CR +3–8%"
+  }
+ ],
+ "languages": [
+  "en",
+  "es"
+ ],
+ "url": "https://eddieatadapty.github.io/leadtech-flow-rebuild/"
+}
